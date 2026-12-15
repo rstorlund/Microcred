@@ -1,0 +1,445 @@
+dataset,column_number,column_name,question_text,import_id
+COS_Post_Assign_Values,1,StartDate,Start Date,"{""ImportId"":""startDate"",""timeZone"":""America/Los_Angeles""}"
+COS_Post_Assign_Values,2,EndDate,End Date,"{""ImportId"":""endDate"",""timeZone"":""America/Los_Angeles""}"
+COS_Post_Assign_Values,3,Status,Response Type,"{""ImportId"":""status""}"
+COS_Post_Assign_Values,4,IPAddress,IP Address,"{""ImportId"":""ipAddress""}"
+COS_Post_Assign_Values,5,Progress,Progress,"{""ImportId"":""progress""}"
+COS_Post_Assign_Values,6,Duration (in seconds),Duration (in seconds),"{""ImportId"":""duration""}"
+COS_Post_Assign_Values,7,Finished,Finished,"{""ImportId"":""finished""}"
+COS_Post_Assign_Values,8,RecordedDate,Recorded Date,"{""ImportId"":""recordedDate"",""timeZone"":""America/Los_Angeles""}"
+COS_Post_Assign_Values,9,ResponseId,Response ID,"{""ImportId"":""_recordId""}"
+COS_Post_Assign_Values,10,RecipientLastName,Recipient Last Name,"{""ImportId"":""recipientLastName""}"
+COS_Post_Assign_Values,11,RecipientFirstName,Recipient First Name,"{""ImportId"":""recipientFirstName""}"
+COS_Post_Assign_Values,12,RecipientEmail,Recipient Email,"{""ImportId"":""recipientEmail""}"
+COS_Post_Assign_Values,13,ExternalReference,External Data Reference,"{""ImportId"":""externalDataReference""}"
+COS_Post_Assign_Values,14,LocationLatitude,Location Latitude,"{""ImportId"":""locationLatitude""}"
+COS_Post_Assign_Values,15,LocationLongitude,Location Longitude,"{""ImportId"":""locationLongitude""}"
+COS_Post_Assign_Values,16,DistributionChannel,Distribution Channel,"{""ImportId"":""distributionChannel""}"
+COS_Post_Assign_Values,17,UserLanguage,User Language,"{""ImportId"":""userLanguage""}"
+COS_Post_Assign_Values,18,Q_RecaptchaScore,Q_RecaptchaScore,"{""ImportId"":""Q_RecaptchaScore""}"
+COS_Post_Assign_Values,19,Last Seen Flow Element ID,Last Seen Flow Element ID,"{""ImportId"":""LastSeenFlowID""}"
+COS_Post_Assign_Values,20,Last Seen Question IDs,Last Seen Question IDs,"{""ImportId"":""LastSeenQuestions""}"
+COS_Post_Assign_Values,21,Q8,"Do you consent to have your work included as part of the research study? 
+Note that you will be prompted to complete the activity even if you select ""no"", however, your submission will not be included in the study.","{""ImportId"":""QID11""}"
+COS_Post_Assign_Values,22,Q11,Enter your unique identifier. DO NOT input your name or student number.,"{""ImportId"":""QID14_TEXT""}"
+COS_Post_Assign_Values,23,Q3,"Scenario: Imagine you are at a summer barbecue talking with a family member or friend who is not a scientist. They ask what you've been reading about recently, and you decide to tell them about the study described above. 
+
+Task: Using your own words, explain what the study was about, what it found, and why it matters. Write it as though you were actually speaking to your family member or friend.
+
+Aim for about 3–6 sentences (a short paragraph).","{""ImportId"":""QID2_TEXT""}"
+COS_Post_Assign_Values,24,Q6_1,What strategies did you use to make your explanation easy to understand and interesting for your audience? - Adjusted word choice,"{""ImportId"":""QID9"",""choiceId"":""1""}"
+COS_Post_Assign_Values,25,Q6_2,What strategies did you use to make your explanation easy to understand and interesting for your audience? - Modified tone,"{""ImportId"":""QID9"",""choiceId"":""2""}"
+COS_Post_Assign_Values,26,Q6_3,What strategies did you use to make your explanation easy to understand and interesting for your audience? - Changed the framing,"{""ImportId"":""QID9"",""choiceId"":""3""}"
+COS_Post_Assign_Values,27,Q6_4,What strategies did you use to make your explanation easy to understand and interesting for your audience? - Adjusted length or level of detail,"{""ImportId"":""QID9"",""choiceId"":""4""}"
+COS_Post_Assign_Values,28,Q6_5,What strategies did you use to make your explanation easy to understand and interesting for your audience? - Reordered content,"{""ImportId"":""QID9"",""choiceId"":""5""}"
+COS_Post_Assign_Values,29,Q6_6,What strategies did you use to make your explanation easy to understand and interesting for your audience? - Used examples or analogies,"{""ImportId"":""QID9"",""choiceId"":""6""}"
+COS_Post_Assign_Values,30,Q6_7,What strategies did you use to make your explanation easy to understand and interesting for your audience? - Connected to audience interests or values,"{""ImportId"":""QID9"",""choiceId"":""7""}"
+COS_Post_Assign_Values,31,Q6_8,What strategies did you use to make your explanation easy to understand and interesting for your audience? - I did not intentionally adapt my explanation,"{""ImportId"":""QID9"",""choiceId"":""8""}"
+COS_Post_Assign_Values,32,Q7,"Is there anything else about how you approached this explanation that helped you communicate clearly? 
+If there was nothing else, write ""No"".","{""ImportId"":""QID8_TEXT""}"
+COS_Post_Values,1,StartDate,Start Date,"{""ImportId"":""startDate"",""timeZone"":""America/Los_Angeles""}"
+COS_Post_Values,2,EndDate,End Date,"{""ImportId"":""endDate"",""timeZone"":""America/Los_Angeles""}"
+COS_Post_Values,3,Status,Response Type,"{""ImportId"":""status""}"
+COS_Post_Values,4,IPAddress,IP Address,"{""ImportId"":""ipAddress""}"
+COS_Post_Values,5,Progress,Progress,"{""ImportId"":""progress""}"
+COS_Post_Values,6,Duration (in seconds),Duration (in seconds),"{""ImportId"":""duration""}"
+COS_Post_Values,7,Finished,Finished,"{""ImportId"":""finished""}"
+COS_Post_Values,8,RecordedDate,Recorded Date,"{""ImportId"":""recordedDate"",""timeZone"":""America/Los_Angeles""}"
+COS_Post_Values,9,ResponseId,Response ID,"{""ImportId"":""_recordId""}"
+COS_Post_Values,10,RecipientLastName,Recipient Last Name,"{""ImportId"":""recipientLastName""}"
+COS_Post_Values,11,RecipientFirstName,Recipient First Name,"{""ImportId"":""recipientFirstName""}"
+COS_Post_Values,12,RecipientEmail,Recipient Email,"{""ImportId"":""recipientEmail""}"
+COS_Post_Values,13,ExternalReference,External Data Reference,"{""ImportId"":""externalDataReference""}"
+COS_Post_Values,14,LocationLatitude,Location Latitude,"{""ImportId"":""locationLatitude""}"
+COS_Post_Values,15,LocationLongitude,Location Longitude,"{""ImportId"":""locationLongitude""}"
+COS_Post_Values,16,DistributionChannel,Distribution Channel,"{""ImportId"":""distributionChannel""}"
+COS_Post_Values,17,UserLanguage,User Language,"{""ImportId"":""userLanguage""}"
+COS_Post_Values,18,Q_RecaptchaScore,Q_RecaptchaScore,"{""ImportId"":""Q_RecaptchaScore""}"
+COS_Post_Values,19,Last Seen Flow Element ID,Last Seen Flow Element ID,"{""ImportId"":""LastSeenFlowID""}"
+COS_Post_Values,20,Last Seen Question IDs,Last Seen Question IDs,"{""ImportId"":""LastSeenQuestions""}"
+COS_Post_Values,21,Q2,Do you consent to complete this activity as part of the research study described above?,"{""ImportId"":""QID10""}"
+COS_Post_Values,22,Q4,Enter your unique identifier. DO NOT input your name or student number.,"{""ImportId"":""QID11_TEXT""}"
+COS_Post_Values,23,Q7_1,Select the top 3 skills that you learned in this course. - Oral communication skills,"{""ImportId"":""QID5"",""choiceId"":""1""}"
+COS_Post_Values,24,Q7_2,Select the top 3 skills that you learned in this course. - Written communication skills,"{""ImportId"":""QID5"",""choiceId"":""2""}"
+COS_Post_Values,25,Q7_3,Select the top 3 skills that you learned in this course. - Visual design skills to enhance communication materials,"{""ImportId"":""QID5"",""choiceId"":""3""}"
+COS_Post_Values,26,Q7_4,"Select the top 3 skills that you learned in this course. - Multimedia communication skills (e.g., social media, videos, podcasts)","{""ImportId"":""QID5"",""choiceId"":""4""}"
+COS_Post_Values,27,Q7_5,"Select the top 3 skills that you learned in this course. - Crafting and delivering key messages that inform, engage, and persuade key audiences","{""ImportId"":""QID5"",""choiceId"":""5""}"
+COS_Post_Values,28,Q7_6,Select the top 3 skills that you learned in this course. - Engaging respectfully and inclusively with diverse stakeholders and community groups,"{""ImportId"":""QID5"",""choiceId"":""6""}"
+COS_Post_Values,29,Q7_7,Select the top 3 skills that you learned in this course. - Understanding and analyzing audience needs,"{""ImportId"":""QID5"",""choiceId"":""7""}"
+COS_Post_Values,30,Q7_8,"Select the top 3 skills that you learned in this course. - Aligning content, delivery methods, and audience expectations","{""ImportId"":""QID5"",""choiceId"":""8""}"
+COS_Post_Values,31,Q7_9,Select the top 3 skills that you learned in this course. - Conducting constructive self- and peer-assessments,"{""ImportId"":""QID5"",""choiceId"":""9""}"
+COS_Post_Values,32,Q9_1,"On a scale of 0-100, how confident are you in the following skills?
+(0 = Not at all confident, 100 = Completely confident)
+Please move each slider to provide your response. - Writing for any audience","{""ImportId"":""QID13_1""}"
+COS_Post_Values,33,Q9_2,"On a scale of 0-100, how confident are you in the following skills?
+(0 = Not at all confident, 100 = Completely confident)
+Please move each slider to provide your response. - Translating scientific or technical content for a non-specialist audience","{""ImportId"":""QID13_2""}"
+COS_Post_Values,34,Q9_3,"On a scale of 0-100, how confident are you in the following skills?
+(0 = Not at all confident, 100 = Completely confident)
+Please move each slider to provide your response. - Giving oral presentations","{""ImportId"":""QID13_3""}"
+COS_Post_Values,35,Q9_4,"On a scale of 0-100, how confident are you in the following skills?
+(0 = Not at all confident, 100 = Completely confident)
+Please move each slider to provide your response. - Using social media","{""ImportId"":""QID13_4""}"
+COS_Post_Values,36,Q9_5,"On a scale of 0-100, how confident are you in the following skills?
+(0 = Not at all confident, 100 = Completely confident)
+Please move each slider to provide your response. - Creating and editing videos","{""ImportId"":""QID13_5""}"
+COS_Post_Values,37,Q9_6,"On a scale of 0-100, how confident are you in the following skills?
+(0 = Not at all confident, 100 = Completely confident)
+Please move each slider to provide your response. - Creating visual materials to support communication","{""ImportId"":""QID13_6""}"
+COS_Post_Values,38,Q9_7,"On a scale of 0-100, how confident are you in the following skills?
+(0 = Not at all confident, 100 = Completely confident)
+Please move each slider to provide your response. - Identifying key messages in scientific literature","{""ImportId"":""QID13_7""}"
+COS_Post_Values,39,Q9_8,"On a scale of 0-100, how confident are you in the following skills?
+(0 = Not at all confident, 100 = Completely confident)
+Please move each slider to provide your response. - Editing written content","{""ImportId"":""QID13_8""}"
+COS_Post_Values,40,Q9_9,"On a scale of 0-100, how confident are you in the following skills?
+(0 = Not at all confident, 100 = Completely confident)
+Please move each slider to provide your response. - Editing multimedia content","{""ImportId"":""QID13_9""}"
+COS_Post_Values,41,Q9_10,"On a scale of 0-100, how confident are you in the following skills?
+(0 = Not at all confident, 100 = Completely confident)
+Please move each slider to provide your response. - Building working relationships with people outside your immediate field","{""ImportId"":""QID13_10""}"
+COS_Post_Values,42,Q14_1,"On a scale of 0-100, how much did your knowledge and skills in the following topics improve over the duration of the course?
+(0 = No improvement, 100 = Greatly improved)
+Please move each slider to provide your response. - Writing for any audience","{""ImportId"":""QID16_1""}"
+COS_Post_Values,43,Q14_2,"On a scale of 0-100, how much did your knowledge and skills in the following topics improve over the duration of the course?
+(0 = No improvement, 100 = Greatly improved)
+Please move each slider to provide your response. - Translating scientific or technical content for a non-specialist audience","{""ImportId"":""QID16_2""}"
+COS_Post_Values,44,Q14_3,"On a scale of 0-100, how much did your knowledge and skills in the following topics improve over the duration of the course?
+(0 = No improvement, 100 = Greatly improved)
+Please move each slider to provide your response. - Giving oral presentations","{""ImportId"":""QID16_3""}"
+COS_Post_Values,45,Q14_4,"On a scale of 0-100, how much did your knowledge and skills in the following topics improve over the duration of the course?
+(0 = No improvement, 100 = Greatly improved)
+Please move each slider to provide your response. - Using social media","{""ImportId"":""QID16_4""}"
+COS_Post_Values,46,Q14_5,"On a scale of 0-100, how much did your knowledge and skills in the following topics improve over the duration of the course?
+(0 = No improvement, 100 = Greatly improved)
+Please move each slider to provide your response. - Creating and editing videos","{""ImportId"":""QID16_5""}"
+COS_Post_Values,47,Q14_6,"On a scale of 0-100, how much did your knowledge and skills in the following topics improve over the duration of the course?
+(0 = No improvement, 100 = Greatly improved)
+Please move each slider to provide your response. - Creating visual materials to support communication","{""ImportId"":""QID16_6""}"
+COS_Post_Values,48,Q14_7,"On a scale of 0-100, how much did your knowledge and skills in the following topics improve over the duration of the course?
+(0 = No improvement, 100 = Greatly improved)
+Please move each slider to provide your response. - Identifying key messages in scientific literature","{""ImportId"":""QID16_7""}"
+COS_Post_Values,49,Q14_8,"On a scale of 0-100, how much did your knowledge and skills in the following topics improve over the duration of the course?
+(0 = No improvement, 100 = Greatly improved)
+Please move each slider to provide your response. - Editing written content","{""ImportId"":""QID16_8""}"
+COS_Post_Values,50,Q14_9,"On a scale of 0-100, how much did your knowledge and skills in the following topics improve over the duration of the course?
+(0 = No improvement, 100 = Greatly improved)
+Please move each slider to provide your response. - Editing multimedia content","{""ImportId"":""QID16_9""}"
+COS_Post_Values,51,Q14_10,"On a scale of 0-100, how much did your knowledge and skills in the following topics improve over the duration of the course?
+(0 = No improvement, 100 = Greatly improved)
+Please move each slider to provide your response. - Building working relationships with people outside your immediate field","{""ImportId"":""QID16_10""}"
+COS_Post_Values,52,Q10,"What is the most important takeaway you gained from this course? This could be a skill, content, or experience.","{""ImportId"":""QID8_TEXT""}"
+COS_Pre_Assign_Values,1,StartDate,Start Date,"{""ImportId"":""startDate"",""timeZone"":""America/Los_Angeles""}"
+COS_Pre_Assign_Values,2,EndDate,End Date,"{""ImportId"":""endDate"",""timeZone"":""America/Los_Angeles""}"
+COS_Pre_Assign_Values,3,Status,Response Type,"{""ImportId"":""status""}"
+COS_Pre_Assign_Values,4,IPAddress,IP Address,"{""ImportId"":""ipAddress""}"
+COS_Pre_Assign_Values,5,Progress,Progress,"{""ImportId"":""progress""}"
+COS_Pre_Assign_Values,6,Duration (in seconds),Duration (in seconds),"{""ImportId"":""duration""}"
+COS_Pre_Assign_Values,7,Finished,Finished,"{""ImportId"":""finished""}"
+COS_Pre_Assign_Values,8,RecordedDate,Recorded Date,"{""ImportId"":""recordedDate"",""timeZone"":""America/Los_Angeles""}"
+COS_Pre_Assign_Values,9,ResponseId,Response ID,"{""ImportId"":""_recordId""}"
+COS_Pre_Assign_Values,10,RecipientLastName,Recipient Last Name,"{""ImportId"":""recipientLastName""}"
+COS_Pre_Assign_Values,11,RecipientFirstName,Recipient First Name,"{""ImportId"":""recipientFirstName""}"
+COS_Pre_Assign_Values,12,RecipientEmail,Recipient Email,"{""ImportId"":""recipientEmail""}"
+COS_Pre_Assign_Values,13,ExternalReference,External Data Reference,"{""ImportId"":""externalDataReference""}"
+COS_Pre_Assign_Values,14,LocationLatitude,Location Latitude,"{""ImportId"":""locationLatitude""}"
+COS_Pre_Assign_Values,15,LocationLongitude,Location Longitude,"{""ImportId"":""locationLongitude""}"
+COS_Pre_Assign_Values,16,DistributionChannel,Distribution Channel,"{""ImportId"":""distributionChannel""}"
+COS_Pre_Assign_Values,17,UserLanguage,User Language,"{""ImportId"":""userLanguage""}"
+COS_Pre_Assign_Values,18,Q_RecaptchaScore,Q_RecaptchaScore,"{""ImportId"":""Q_RecaptchaScore""}"
+COS_Pre_Assign_Values,19,Q8,"Do you consent to have your work included as part of the research study? 
+Note that you will be prompted to complete the activity even if you select ""no"", however, your submission will not be included in the study.","{""ImportId"":""QID11""}"
+COS_Pre_Assign_Values,20,Q11,Enter your unique identifier. DO NOT input your name or student number.,"{""ImportId"":""QID14_TEXT""}"
+COS_Pre_Assign_Values,21,Q3,"Scenario: Imagine you are at a summer barbecue talking with a family member or friend who is not a scientist. They ask what you've been reading about recently, and you decide to tell them about the study described above. 
+
+Task: Using your own words, explain what the study was about, what it found, and why it matters. Write it as though you were actually speaking to your family member or friend.
+
+Aim for about 3–6 sentences (a short paragraph).","{""ImportId"":""QID2_TEXT""}"
+COS_Pre_Assign_Values,22,Q6_1,What strategies did you use to make your explanation easy to understand and interesting for your audience? - Adjusted word choice,"{""ImportId"":""QID9"",""choiceId"":""1""}"
+COS_Pre_Assign_Values,23,Q6_2,What strategies did you use to make your explanation easy to understand and interesting for your audience? - Modified tone,"{""ImportId"":""QID9"",""choiceId"":""2""}"
+COS_Pre_Assign_Values,24,Q6_3,What strategies did you use to make your explanation easy to understand and interesting for your audience? - Changed the framing,"{""ImportId"":""QID9"",""choiceId"":""3""}"
+COS_Pre_Assign_Values,25,Q6_4,What strategies did you use to make your explanation easy to understand and interesting for your audience? - Adjusted length or level of detail,"{""ImportId"":""QID9"",""choiceId"":""4""}"
+COS_Pre_Assign_Values,26,Q6_5,What strategies did you use to make your explanation easy to understand and interesting for your audience? - Reordered content,"{""ImportId"":""QID9"",""choiceId"":""5""}"
+COS_Pre_Assign_Values,27,Q6_6,What strategies did you use to make your explanation easy to understand and interesting for your audience? - Used examples or analogies,"{""ImportId"":""QID9"",""choiceId"":""6""}"
+COS_Pre_Assign_Values,28,Q6_7,What strategies did you use to make your explanation easy to understand and interesting for your audience? - Connected to audience interests or values,"{""ImportId"":""QID9"",""choiceId"":""7""}"
+COS_Pre_Assign_Values,29,Q6_8,What strategies did you use to make your explanation easy to understand and interesting for your audience? - I did not intentionally adapt my explanation,"{""ImportId"":""QID9"",""choiceId"":""8""}"
+COS_Pre_Assign_Values,30,Q7,"Is there anything else about how you approached this explanation that helped you communicate clearly? 
+If there was nothing else, write ""No"".","{""ImportId"":""QID8_TEXT""}"
+COS_Pre_Values,1,StartDate,Start Date,"{""ImportId"":""startDate"",""timeZone"":""America/Los_Angeles""}"
+COS_Pre_Values,2,EndDate,End Date,"{""ImportId"":""endDate"",""timeZone"":""America/Los_Angeles""}"
+COS_Pre_Values,3,Status,Response Type,"{""ImportId"":""status""}"
+COS_Pre_Values,4,IPAddress,IP Address,"{""ImportId"":""ipAddress""}"
+COS_Pre_Values,5,Progress,Progress,"{""ImportId"":""progress""}"
+COS_Pre_Values,6,Duration (in seconds),Duration (in seconds),"{""ImportId"":""duration""}"
+COS_Pre_Values,7,Finished,Finished,"{""ImportId"":""finished""}"
+COS_Pre_Values,8,RecordedDate,Recorded Date,"{""ImportId"":""recordedDate"",""timeZone"":""America/Los_Angeles""}"
+COS_Pre_Values,9,ResponseId,Response ID,"{""ImportId"":""_recordId""}"
+COS_Pre_Values,10,RecipientLastName,Recipient Last Name,"{""ImportId"":""recipientLastName""}"
+COS_Pre_Values,11,RecipientFirstName,Recipient First Name,"{""ImportId"":""recipientFirstName""}"
+COS_Pre_Values,12,RecipientEmail,Recipient Email,"{""ImportId"":""recipientEmail""}"
+COS_Pre_Values,13,ExternalReference,External Data Reference,"{""ImportId"":""externalDataReference""}"
+COS_Pre_Values,14,LocationLatitude,Location Latitude,"{""ImportId"":""locationLatitude""}"
+COS_Pre_Values,15,LocationLongitude,Location Longitude,"{""ImportId"":""locationLongitude""}"
+COS_Pre_Values,16,DistributionChannel,Distribution Channel,"{""ImportId"":""distributionChannel""}"
+COS_Pre_Values,17,UserLanguage,User Language,"{""ImportId"":""userLanguage""}"
+COS_Pre_Values,18,Q_RecaptchaScore,Q_RecaptchaScore,"{""ImportId"":""Q_RecaptchaScore""}"
+COS_Pre_Values,19,Q2,Do you consent to complete this activity as part of the research study described above?,"{""ImportId"":""QID10""}"
+COS_Pre_Values,20,Q4,Enter your unique identifier. DO NOT input your name or student number.,"{""ImportId"":""QID11_TEXT""}"
+COS_Pre_Values,21,Q6,What is your primary reason for taking this course? - Selected Choice,"{""ImportId"":""QID3""}"
+COS_Pre_Values,22,Q6_7_TEXT,What is your primary reason for taking this course? - None of the above (please specify): - Text,"{""ImportId"":""QID3_7_TEXT""}"
+COS_Pre_Values,23,Q7_1,Select the top 3 skills that you would like to learn in this course - Oral communication skills,"{""ImportId"":""QID5"",""choiceId"":""1""}"
+COS_Pre_Values,24,Q7_2,Select the top 3 skills that you would like to learn in this course - Written communication skills,"{""ImportId"":""QID5"",""choiceId"":""2""}"
+COS_Pre_Values,25,Q7_3,Select the top 3 skills that you would like to learn in this course - Visual design skills to enhance communication materials,"{""ImportId"":""QID5"",""choiceId"":""3""}"
+COS_Pre_Values,26,Q7_4,"Select the top 3 skills that you would like to learn in this course - Multimedia communication skills (e.g., social media, videos, podcasts)","{""ImportId"":""QID5"",""choiceId"":""4""}"
+COS_Pre_Values,27,Q7_5,"Select the top 3 skills that you would like to learn in this course - Crafting and delivering key messages that inform, engage, and persuade key audiences","{""ImportId"":""QID5"",""choiceId"":""5""}"
+COS_Pre_Values,28,Q7_6,Select the top 3 skills that you would like to learn in this course - Engaging respectfully and inclusively with diverse stakeholders and community groups,"{""ImportId"":""QID5"",""choiceId"":""6""}"
+COS_Pre_Values,29,Q7_7,Select the top 3 skills that you would like to learn in this course - Understanding and analyzing audience needs,"{""ImportId"":""QID5"",""choiceId"":""7""}"
+COS_Pre_Values,30,Q7_8,"Select the top 3 skills that you would like to learn in this course - Aligning content, delivery methods, and audience expectations","{""ImportId"":""QID5"",""choiceId"":""8""}"
+COS_Pre_Values,31,Q7_9,Select the top 3 skills that you would like to learn in this course - Conducting constructive self- and peer-assessments,"{""ImportId"":""QID5"",""choiceId"":""9""}"
+COS_Pre_Values,32,Q9_1,"On a scale of 0-100, how confident are you in the following skills?
+(0 = Not at all confident, 100 = Completely confident)
+Please move each slider to provide your response. - Writing for any audience","{""ImportId"":""QID13_1""}"
+COS_Pre_Values,33,Q9_2,"On a scale of 0-100, how confident are you in the following skills?
+(0 = Not at all confident, 100 = Completely confident)
+Please move each slider to provide your response. - Translating scientific or technical content for a non-specialist audience","{""ImportId"":""QID13_2""}"
+COS_Pre_Values,34,Q9_3,"On a scale of 0-100, how confident are you in the following skills?
+(0 = Not at all confident, 100 = Completely confident)
+Please move each slider to provide your response. - Giving oral presentations","{""ImportId"":""QID13_3""}"
+COS_Pre_Values,35,Q9_4,"On a scale of 0-100, how confident are you in the following skills?
+(0 = Not at all confident, 100 = Completely confident)
+Please move each slider to provide your response. - Using social media","{""ImportId"":""QID13_4""}"
+COS_Pre_Values,36,Q9_5,"On a scale of 0-100, how confident are you in the following skills?
+(0 = Not at all confident, 100 = Completely confident)
+Please move each slider to provide your response. - Creating and editing videos","{""ImportId"":""QID13_5""}"
+COS_Pre_Values,37,Q9_6,"On a scale of 0-100, how confident are you in the following skills?
+(0 = Not at all confident, 100 = Completely confident)
+Please move each slider to provide your response. - Creating visual materials to support communication","{""ImportId"":""QID13_6""}"
+COS_Pre_Values,38,Q9_7,"On a scale of 0-100, how confident are you in the following skills?
+(0 = Not at all confident, 100 = Completely confident)
+Please move each slider to provide your response. - Identifying key messages in scientific literature","{""ImportId"":""QID13_7""}"
+COS_Pre_Values,39,Q9_8,"On a scale of 0-100, how confident are you in the following skills?
+(0 = Not at all confident, 100 = Completely confident)
+Please move each slider to provide your response. - Editing written content","{""ImportId"":""QID13_8""}"
+COS_Pre_Values,40,Q9_9,"On a scale of 0-100, how confident are you in the following skills?
+(0 = Not at all confident, 100 = Completely confident)
+Please move each slider to provide your response. - Editing multimedia content","{""ImportId"":""QID13_9""}"
+COS_Pre_Values,41,Q9_10,"On a scale of 0-100, how confident are you in the following skills?
+(0 = Not at all confident, 100 = Completely confident)
+Please move each slider to provide your response. - Building working relationships with people outside your immediate field","{""ImportId"":""QID13_10""}"
+COS_Pre_Values,42,Q10,What do you hope to gain from this course? Please write a few sentences about your goals or what you would like to achieve.,"{""ImportId"":""QID8_TEXT""}"
+COS_Pre_Values,43,Q11,What is your current employment status? - Selected Choice,"{""ImportId"":""QID4""}"
+COS_Pre_Values,44,Q11_5_TEXT,What is your current employment status? - Other (please specify): - Text,"{""ImportId"":""QID4_5_TEXT""}"
+Intro_Post_Assign_Values,1,StartDate,Start Date,"{""ImportId"":""startDate"",""timeZone"":""America/Los_Angeles""}"
+Intro_Post_Assign_Values,2,EndDate,End Date,"{""ImportId"":""endDate"",""timeZone"":""America/Los_Angeles""}"
+Intro_Post_Assign_Values,3,Status,Response Type,"{""ImportId"":""status""}"
+Intro_Post_Assign_Values,4,IPAddress,IP Address,"{""ImportId"":""ipAddress""}"
+Intro_Post_Assign_Values,5,Progress,Progress,"{""ImportId"":""progress""}"
+Intro_Post_Assign_Values,6,Duration (in seconds),Duration (in seconds),"{""ImportId"":""duration""}"
+Intro_Post_Assign_Values,7,Finished,Finished,"{""ImportId"":""finished""}"
+Intro_Post_Assign_Values,8,RecordedDate,Recorded Date,"{""ImportId"":""recordedDate"",""timeZone"":""America/Los_Angeles""}"
+Intro_Post_Assign_Values,9,ResponseId,Response ID,"{""ImportId"":""_recordId""}"
+Intro_Post_Assign_Values,10,RecipientLastName,Recipient Last Name,"{""ImportId"":""recipientLastName""}"
+Intro_Post_Assign_Values,11,RecipientFirstName,Recipient First Name,"{""ImportId"":""recipientFirstName""}"
+Intro_Post_Assign_Values,12,RecipientEmail,Recipient Email,"{""ImportId"":""recipientEmail""}"
+Intro_Post_Assign_Values,13,ExternalReference,External Data Reference,"{""ImportId"":""externalDataReference""}"
+Intro_Post_Assign_Values,14,LocationLatitude,Location Latitude,"{""ImportId"":""locationLatitude""}"
+Intro_Post_Assign_Values,15,LocationLongitude,Location Longitude,"{""ImportId"":""locationLongitude""}"
+Intro_Post_Assign_Values,16,DistributionChannel,Distribution Channel,"{""ImportId"":""distributionChannel""}"
+Intro_Post_Assign_Values,17,UserLanguage,User Language,"{""ImportId"":""userLanguage""}"
+Intro_Post_Assign_Values,18,Q_RecaptchaScore,Q_RecaptchaScore,"{""ImportId"":""Q_RecaptchaScore""}"
+Intro_Post_Assign_Values,19,Last Seen Flow Element ID,Last Seen Flow Element ID,"{""ImportId"":""LastSeenFlowID""}"
+Intro_Post_Assign_Values,20,Last Seen Question IDs,Last Seen Question IDs,"{""ImportId"":""LastSeenQuestions""}"
+Intro_Post_Assign_Values,21,Q8,"Do you consent to have your work included as part of the research study? 
+Note that you will be prompted to complete the activity even if you select ""no"", however, your submission will not be included in the study.","{""ImportId"":""QID11""}"
+Intro_Post_Assign_Values,22,Q11,Enter your unique identifier. DO NOT input your name or student number.,"{""ImportId"":""QID14_TEXT""}"
+Intro_Post_Assign_Values,23,Q1,"Scenario: Imagine you are discussing the concept of Water Back with a coworker. 
+
+Task: Using your own words, explain what you believe are the most important, key take away messages from the Water Back reading. What did you learn? How will what you learned influence your work?
+
+Aim for about 3–6 sentences (a short paragraph).","{""ImportId"":""QID2_TEXT""}"
+Intro_Post_Assign_Values,24,Q3,Why do you think those are the most important things to communicate about that reading?,"{""ImportId"":""QID9_TEXT""}"
+Intro_Post_Assign_Values,25,Q4,"Is there anything else about the Water Back reading you would like to share? 
+If there was nothing else, write ""No"".","{""ImportId"":""QID8_TEXT""}"
+Intro_Post_Values,1,StartDate,Start Date,"{""ImportId"":""startDate"",""timeZone"":""America/Los_Angeles""}"
+Intro_Post_Values,2,EndDate,End Date,"{""ImportId"":""endDate"",""timeZone"":""America/Los_Angeles""}"
+Intro_Post_Values,3,Status,Response Type,"{""ImportId"":""status""}"
+Intro_Post_Values,4,IPAddress,IP Address,"{""ImportId"":""ipAddress""}"
+Intro_Post_Values,5,Progress,Progress,"{""ImportId"":""progress""}"
+Intro_Post_Values,6,Duration (in seconds),Duration (in seconds),"{""ImportId"":""duration""}"
+Intro_Post_Values,7,Finished,Finished,"{""ImportId"":""finished""}"
+Intro_Post_Values,8,RecordedDate,Recorded Date,"{""ImportId"":""recordedDate"",""timeZone"":""America/Los_Angeles""}"
+Intro_Post_Values,9,ResponseId,Response ID,"{""ImportId"":""_recordId""}"
+Intro_Post_Values,10,RecipientLastName,Recipient Last Name,"{""ImportId"":""recipientLastName""}"
+Intro_Post_Values,11,RecipientFirstName,Recipient First Name,"{""ImportId"":""recipientFirstName""}"
+Intro_Post_Values,12,RecipientEmail,Recipient Email,"{""ImportId"":""recipientEmail""}"
+Intro_Post_Values,13,ExternalReference,External Data Reference,"{""ImportId"":""externalDataReference""}"
+Intro_Post_Values,14,LocationLatitude,Location Latitude,"{""ImportId"":""locationLatitude""}"
+Intro_Post_Values,15,LocationLongitude,Location Longitude,"{""ImportId"":""locationLongitude""}"
+Intro_Post_Values,16,DistributionChannel,Distribution Channel,"{""ImportId"":""distributionChannel""}"
+Intro_Post_Values,17,UserLanguage,User Language,"{""ImportId"":""userLanguage""}"
+Intro_Post_Values,18,Q_RecaptchaScore,Q_RecaptchaScore,"{""ImportId"":""Q_RecaptchaScore""}"
+Intro_Post_Values,19,Last Seen Flow Element ID,Last Seen Flow Element ID,"{""ImportId"":""LastSeenFlowID""}"
+Intro_Post_Values,20,Last Seen Question IDs,Last Seen Question IDs,"{""ImportId"":""LastSeenQuestions""}"
+Intro_Post_Values,21,Q2,Do you consent to complete this activity as part of the research study described above?,"{""ImportId"":""QID10""}"
+Intro_Post_Values,22,Q4,Enter your unique identifier. DO NOT input your name or student number.,"{""ImportId"":""QID11_TEXT""}"
+Intro_Post_Values,23,Q6_1,Select the top 3 skills that you learned in this course. - Research skill: ethical use and citation of scholarly and other sources,"{""ImportId"":""QID5"",""choiceId"":""1""}"
+Intro_Post_Values,24,Q6_2,Select the top 3 skills that you learned in this course. - Written communication skills,"{""ImportId"":""QID5"",""choiceId"":""2""}"
+Intro_Post_Values,25,Q6_3,Select the top 3 skills that you learned in this course. - Metacognition (thinking about and reflecting on your own thinking and learning),"{""ImportId"":""QID5"",""choiceId"":""3""}"
+Intro_Post_Values,26,Q6_4,Select the top 3 skills that you learned in this course. - Research skill: finding high quality and useful data,"{""ImportId"":""QID5"",""choiceId"":""4""}"
+Intro_Post_Values,27,Q6_5,Select the top 3 skills that you learned in this course. - Engaging respectfully and inclusively with diverse information sources,"{""ImportId"":""QID5"",""choiceId"":""5""}"
+Intro_Post_Values,28,Q6_6,Select the top 3 skills that you learned in this course. - Engaging respectfully and inclusively with diverse stakeholders and community groups,"{""ImportId"":""QID5"",""choiceId"":""6""}"
+Intro_Post_Values,29,Q6_7,Select the top 3 skills that you learned in this course. - Research skill: summarizing arguments and evidence,"{""ImportId"":""QID5"",""choiceId"":""7""}"
+Intro_Post_Values,30,Q6_8,"Select the top 3 skills that you learned in this course. - Aligning content, delivery methods, and audience expectations","{""ImportId"":""QID5"",""choiceId"":""8""}"
+Intro_Post_Values,31,Q6_9,Select the top 3 skills that you learned in this course. - Conducting constructive self- and peer-assessments,"{""ImportId"":""QID5"",""choiceId"":""9""}"
+Intro_Post_Values,32,Q7_1,"On a scale of 0-100, how confident are you in the following skills?
+(0 = Not at all confident, 100 = Completely confident)
+Please move each slider to provide your response. - Scientific writing","{""ImportId"":""QID13_1""}"
+Intro_Post_Values,33,Q7_2,"On a scale of 0-100, how confident are you in the following skills?
+(0 = Not at all confident, 100 = Completely confident)
+Please move each slider to provide your response. - Summarizing a scientific or scholarly argument","{""ImportId"":""QID13_2""}"
+Intro_Post_Values,34,Q7_3,"On a scale of 0-100, how confident are you in the following skills?
+(0 = Not at all confident, 100 = Completely confident)
+Please move each slider to provide your response. - Metacognition","{""ImportId"":""QID13_3""}"
+Intro_Post_Values,35,Q7_4,"On a scale of 0-100, how confident are you in the following skills?
+(0 = Not at all confident, 100 = Completely confident)
+Please move each slider to provide your response. - Citing scholarly sources","{""ImportId"":""QID13_4""}"
+Intro_Post_Values,36,Q7_5,"On a scale of 0-100, how confident are you in the following skills?
+(0 = Not at all confident, 100 = Completely confident)
+Please move each slider to provide your response. - Self and peer assessments","{""ImportId"":""QID13_5""}"
+Intro_Post_Values,37,Q7_6,"On a scale of 0-100, how confident are you in the following skills?
+(0 = Not at all confident, 100 = Completely confident)
+Please move each slider to provide your response. - Written communication: clear writing, grammar flow, organization","{""ImportId"":""QID13_6""}"
+Intro_Post_Values,38,Q7_7,"On a scale of 0-100, how confident are you in the following skills?
+(0 = Not at all confident, 100 = Completely confident)
+Please move each slider to provide your response. - Identifying key messages in scientific literature","{""ImportId"":""QID13_7""}"
+Intro_Post_Values,39,Q7_8,"On a scale of 0-100, how confident are you in the following skills?
+(0 = Not at all confident, 100 = Completely confident)
+Please move each slider to provide your response. - Editing written content for clarity, grammar, flow, audience","{""ImportId"":""QID13_8""}"
+Intro_Post_Values,40,Q7_9,"On a scale of 0-100, how confident are you in the following skills?
+(0 = Not at all confident, 100 = Completely confident)
+Please move each slider to provide your response. - Identifying local vs large scale SBE goals","{""ImportId"":""QID13_9""}"
+Intro_Post_Values,41,Q7_10,"On a scale of 0-100, how confident are you in the following skills?
+(0 = Not at all confident, 100 = Completely confident)
+Please move each slider to provide your response. - Building working relationships with people outside your immediate field","{""ImportId"":""QID13_10""}"
+Intro_Post_Values,42,Q8_1,"On a scale of 0-100, how much did your knowledge and skills in the following topics improve over the duration of the course?
+(0 = No improvement, 100 = Greatly improved)
+Please move each slider to provide your response. - Scientific writing","{""ImportId"":""QID17_1""}"
+Intro_Post_Values,43,Q8_2,"On a scale of 0-100, how much did your knowledge and skills in the following topics improve over the duration of the course?
+(0 = No improvement, 100 = Greatly improved)
+Please move each slider to provide your response. - Summarizing a scientific or scholarly argument","{""ImportId"":""QID17_2""}"
+Intro_Post_Values,44,Q8_3,"On a scale of 0-100, how much did your knowledge and skills in the following topics improve over the duration of the course?
+(0 = No improvement, 100 = Greatly improved)
+Please move each slider to provide your response. - Metacognition","{""ImportId"":""QID17_3""}"
+Intro_Post_Values,45,Q8_4,"On a scale of 0-100, how much did your knowledge and skills in the following topics improve over the duration of the course?
+(0 = No improvement, 100 = Greatly improved)
+Please move each slider to provide your response. - Citing scholarly sources","{""ImportId"":""QID17_4""}"
+Intro_Post_Values,46,Q8_5,"On a scale of 0-100, how much did your knowledge and skills in the following topics improve over the duration of the course?
+(0 = No improvement, 100 = Greatly improved)
+Please move each slider to provide your response. - Self and peer assessments","{""ImportId"":""QID17_5""}"
+Intro_Post_Values,47,Q8_6,"On a scale of 0-100, how much did your knowledge and skills in the following topics improve over the duration of the course?
+(0 = No improvement, 100 = Greatly improved)
+Please move each slider to provide your response. - Written communication: clear writing, grammar flow, organization","{""ImportId"":""QID17_6""}"
+Intro_Post_Values,48,Q8_7,"On a scale of 0-100, how much did your knowledge and skills in the following topics improve over the duration of the course?
+(0 = No improvement, 100 = Greatly improved)
+Please move each slider to provide your response. - Identifying key messages in scientific literature","{""ImportId"":""QID17_7""}"
+Intro_Post_Values,49,Q8_8,"On a scale of 0-100, how much did your knowledge and skills in the following topics improve over the duration of the course?
+(0 = No improvement, 100 = Greatly improved)
+Please move each slider to provide your response. - Editing written content for clarity, grammar, flow, audience","{""ImportId"":""QID17_8""}"
+Intro_Post_Values,50,Q8_9,"On a scale of 0-100, how much did your knowledge and skills in the following topics improve over the duration of the course?
+(0 = No improvement, 100 = Greatly improved)
+Please move each slider to provide your response. - Identifying local vs large scale SBE goals","{""ImportId"":""QID17_9""}"
+Intro_Post_Values,51,Q8_10,"On a scale of 0-100, how much did your knowledge and skills in the following topics improve over the duration of the course?
+(0 = No improvement, 100 = Greatly improved)
+Please move each slider to provide your response. - Building working relationships with people outside your immediate field","{""ImportId"":""QID17_10""}"
+Intro_Post_Values,52,Q9,"What is the most important takeaway you gained from this course? This could be a skill, content, or experience.","{""ImportId"":""QID8_TEXT""}"
+Intro_Pre_Assign_Values,1,StartDate,Start Date,"{""ImportId"":""startDate"",""timeZone"":""America/Los_Angeles""}"
+Intro_Pre_Assign_Values,2,EndDate,End Date,"{""ImportId"":""endDate"",""timeZone"":""America/Los_Angeles""}"
+Intro_Pre_Assign_Values,3,Status,Response Type,"{""ImportId"":""status""}"
+Intro_Pre_Assign_Values,4,IPAddress,IP Address,"{""ImportId"":""ipAddress""}"
+Intro_Pre_Assign_Values,5,Progress,Progress,"{""ImportId"":""progress""}"
+Intro_Pre_Assign_Values,6,Duration (in seconds),Duration (in seconds),"{""ImportId"":""duration""}"
+Intro_Pre_Assign_Values,7,Finished,Finished,"{""ImportId"":""finished""}"
+Intro_Pre_Assign_Values,8,RecordedDate,Recorded Date,"{""ImportId"":""recordedDate"",""timeZone"":""America/Los_Angeles""}"
+Intro_Pre_Assign_Values,9,ResponseId,Response ID,"{""ImportId"":""_recordId""}"
+Intro_Pre_Assign_Values,10,RecipientLastName,Recipient Last Name,"{""ImportId"":""recipientLastName""}"
+Intro_Pre_Assign_Values,11,RecipientFirstName,Recipient First Name,"{""ImportId"":""recipientFirstName""}"
+Intro_Pre_Assign_Values,12,RecipientEmail,Recipient Email,"{""ImportId"":""recipientEmail""}"
+Intro_Pre_Assign_Values,13,ExternalReference,External Data Reference,"{""ImportId"":""externalDataReference""}"
+Intro_Pre_Assign_Values,14,LocationLatitude,Location Latitude,"{""ImportId"":""locationLatitude""}"
+Intro_Pre_Assign_Values,15,LocationLongitude,Location Longitude,"{""ImportId"":""locationLongitude""}"
+Intro_Pre_Assign_Values,16,DistributionChannel,Distribution Channel,"{""ImportId"":""distributionChannel""}"
+Intro_Pre_Assign_Values,17,UserLanguage,User Language,"{""ImportId"":""userLanguage""}"
+Intro_Pre_Assign_Values,18,Q8,"Do you consent to have your work included as part of the research study? 
+Note that you will be prompted to complete the activity even if you select ""no"", however, your submission will not be included in the study.","{""ImportId"":""QID11""}"
+Intro_Pre_Assign_Values,19,Q11,Enter your unique identifier. DO NOT input your name or student number.,"{""ImportId"":""QID14_TEXT""}"
+Intro_Pre_Assign_Values,20,QID20,"Who is the intended audience for this reading? If you aren't sure, use your best judgement to decide based on the language, type of publication, and topic.","{""ImportId"":""QID20_TEXT""}"
+Intro_Pre_Assign_Values,21,QID21,What is the main argument or message of this reading?,"{""ImportId"":""QID21_TEXT""}"
+Intro_Pre_Assign_Values,22,QID22,"What is a key piece of evidence you have for deciding: 1) who the audience is, and 2) what the main argument/message is? This can include quotes from the text, images/figures (you can describe these or say 'Figure #), or anything else you think is relevant.","{""ImportId"":""QID22_TEXT""}"
+Intro_Pre_Assign_Values,23,QID23,"How does this work contribute to 
+the Sustainable Blue Economy? Any areas 
+for progress/improvement?","{""ImportId"":""QID23_TEXT""}"
+Intro_Pre_Assign_Values,24,QID8,"Did you learn anything while reading this piece that you would like to share?
+If there was nothing else, write ""No"".","{""ImportId"":""QID8_TEXT""}"
+Intro_Pre_Values,1,StartDate,Start Date,"{""ImportId"":""startDate"",""timeZone"":""America/Los_Angeles""}"
+Intro_Pre_Values,2,EndDate,End Date,"{""ImportId"":""endDate"",""timeZone"":""America/Los_Angeles""}"
+Intro_Pre_Values,3,Status,Response Type,"{""ImportId"":""status""}"
+Intro_Pre_Values,4,IPAddress,IP Address,"{""ImportId"":""ipAddress""}"
+Intro_Pre_Values,5,Progress,Progress,"{""ImportId"":""progress""}"
+Intro_Pre_Values,6,Duration (in seconds),Duration (in seconds),"{""ImportId"":""duration""}"
+Intro_Pre_Values,7,Finished,Finished,"{""ImportId"":""finished""}"
+Intro_Pre_Values,8,RecordedDate,Recorded Date,"{""ImportId"":""recordedDate"",""timeZone"":""America/Los_Angeles""}"
+Intro_Pre_Values,9,ResponseId,Response ID,"{""ImportId"":""_recordId""}"
+Intro_Pre_Values,10,RecipientLastName,Recipient Last Name,"{""ImportId"":""recipientLastName""}"
+Intro_Pre_Values,11,RecipientFirstName,Recipient First Name,"{""ImportId"":""recipientFirstName""}"
+Intro_Pre_Values,12,RecipientEmail,Recipient Email,"{""ImportId"":""recipientEmail""}"
+Intro_Pre_Values,13,ExternalReference,External Data Reference,"{""ImportId"":""externalDataReference""}"
+Intro_Pre_Values,14,LocationLatitude,Location Latitude,"{""ImportId"":""locationLatitude""}"
+Intro_Pre_Values,15,LocationLongitude,Location Longitude,"{""ImportId"":""locationLongitude""}"
+Intro_Pre_Values,16,DistributionChannel,Distribution Channel,"{""ImportId"":""distributionChannel""}"
+Intro_Pre_Values,17,UserLanguage,User Language,"{""ImportId"":""userLanguage""}"
+Intro_Pre_Values,18,Q2,Do you consent to complete this activity as part of the research study described above?,"{""ImportId"":""QID10""}"
+Intro_Pre_Values,19,Q4,Enter your unique identifier. DO NOT input your name or student number.,"{""ImportId"":""QID11_TEXT""}"
+Intro_Pre_Values,20,Q6,What is your primary reason for taking this course? - Selected Choice,"{""ImportId"":""QID3""}"
+Intro_Pre_Values,21,Q6_7_TEXT,What is your primary reason for taking this course? - None of the above (please specify): - Text,"{""ImportId"":""QID3_7_TEXT""}"
+Intro_Pre_Values,22,Q7_1,Select the top 3 skills that you would like to learn in this course - Research Skill: ethical use and citation of scholarly and other sources,"{""ImportId"":""QID5"",""choiceId"":""1""}"
+Intro_Pre_Values,23,Q7_2,Select the top 3 skills that you would like to learn in this course - Written communication skills,"{""ImportId"":""QID5"",""choiceId"":""2""}"
+Intro_Pre_Values,24,Q7_3,Select the top 3 skills that you would like to learn in this course - Metacognition (thinking about and reflecting on your own thinking and learning),"{""ImportId"":""QID5"",""choiceId"":""3""}"
+Intro_Pre_Values,25,Q7_4,Select the top 3 skills that you would like to learn in this course - Research skill: finding high quality and useful data,"{""ImportId"":""QID5"",""choiceId"":""4""}"
+Intro_Pre_Values,26,Q7_5,Select the top 3 skills that you would like to learn in this course - Engaging respectfully and inclusively with diverse information sources,"{""ImportId"":""QID5"",""choiceId"":""5""}"
+Intro_Pre_Values,27,Q7_6,Select the top 3 skills that you would like to learn in this course - Engaging respectfully and inclusively with diverse stakeholders and community groups,"{""ImportId"":""QID5"",""choiceId"":""6""}"
+Intro_Pre_Values,28,Q7_7,Select the top 3 skills that you would like to learn in this course - Research skill: summarizing arguments and evidence,"{""ImportId"":""QID5"",""choiceId"":""7""}"
+Intro_Pre_Values,29,Q7_8,"Select the top 3 skills that you would like to learn in this course - Aligning content, delivery methods, and audience expectations","{""ImportId"":""QID5"",""choiceId"":""8""}"
+Intro_Pre_Values,30,Q7_9,Select the top 3 skills that you would like to learn in this course - Conducting constructive self- and peer-assessments,"{""ImportId"":""QID5"",""choiceId"":""9""}"
+Intro_Pre_Values,31,Q9_1,"On a scale of 0-100, how confident are you in the following [course] skills?
+(0 = Not at all confident, 100 = Completely confident)
+Please move each slider to provide your response. - Scientific writing","{""ImportId"":""QID13_1""}"
+Intro_Pre_Values,32,Q9_2,"On a scale of 0-100, how confident are you in the following [course] skills?
+(0 = Not at all confident, 100 = Completely confident)
+Please move each slider to provide your response. - Summarizing a scientific or scholarly argument","{""ImportId"":""QID13_2""}"
+Intro_Pre_Values,33,Q9_3,"On a scale of 0-100, how confident are you in the following [course] skills?
+(0 = Not at all confident, 100 = Completely confident)
+Please move each slider to provide your response. - Metacognition","{""ImportId"":""QID13_3""}"
+Intro_Pre_Values,34,Q9_4,"On a scale of 0-100, how confident are you in the following [course] skills?
+(0 = Not at all confident, 100 = Completely confident)
+Please move each slider to provide your response. - Citing scholarly sources","{""ImportId"":""QID13_4""}"
+Intro_Pre_Values,35,Q9_5,"On a scale of 0-100, how confident are you in the following [course] skills?
+(0 = Not at all confident, 100 = Completely confident)
+Please move each slider to provide your response. - Self and peer assessments","{""ImportId"":""QID13_5""}"
+Intro_Pre_Values,36,Q9_6,"On a scale of 0-100, how confident are you in the following [course] skills?
+(0 = Not at all confident, 100 = Completely confident)
+Please move each slider to provide your response. - Written communication: clear writing, grammar, flow, organization","{""ImportId"":""QID13_6""}"
+Intro_Pre_Values,37,Q9_7,"On a scale of 0-100, how confident are you in the following [course] skills?
+(0 = Not at all confident, 100 = Completely confident)
+Please move each slider to provide your response. - Identifying key messages in scientific literature","{""ImportId"":""QID13_7""}"
+Intro_Pre_Values,38,Q9_8,"On a scale of 0-100, how confident are you in the following [course] skills?
+(0 = Not at all confident, 100 = Completely confident)
+Please move each slider to provide your response. - Editing written content for clarity, grammar, flow, audience","{""ImportId"":""QID13_8""}"
+Intro_Pre_Values,39,Q9_9,"On a scale of 0-100, how confident are you in the following [course] skills?
+(0 = Not at all confident, 100 = Completely confident)
+Please move each slider to provide your response. - Identifying local vs large scale SBE goals","{""ImportId"":""QID13_9""}"
+Intro_Pre_Values,40,Q9_10,"On a scale of 0-100, how confident are you in the following [course] skills?
+(0 = Not at all confident, 100 = Completely confident)
+Please move each slider to provide your response. - Building working relationships with people outside your immediate field","{""ImportId"":""QID13_10""}"
+Intro_Pre_Values,41,Q10,What do you hope to gain from this course? Please write a few sentences about your goals or what you would like to achieve.,"{""ImportId"":""QID8_TEXT""}"
+Intro_Pre_Values,42,Q11,What is your current employment status? - Selected Choice,"{""ImportId"":""QID4""}"
+Intro_Pre_Values,43,Q11_5_TEXT,What is your current employment status? - Other (please specify): - Text,"{""ImportId"":""QID4_5_TEXT""}"
