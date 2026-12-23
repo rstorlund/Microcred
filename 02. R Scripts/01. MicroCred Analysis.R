@@ -649,3 +649,15 @@ top_improvement <- improvement_summary |>
   ungroup()
 
 View(top_improvement)
+
+confidence_summary |>
+  group_by(course) |>
+  summarise(
+    skills_increased = sum(median_change > 0),
+    skills_unchanged = sum(median_change == 0),
+    skills_decreased = sum(median_change < 0)
+  )
+
+confidence_summary |>
+  filter(course == "Intro", median_change == 0) |>
+  select(skill, median_pre, median_post)
